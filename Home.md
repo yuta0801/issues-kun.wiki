@@ -1,6 +1,6 @@
 # issues-kun (問題くん)
 
-問題くんはそれぞれのDiscordのサーバー内でIssuesを管理できるBotです。
+問題くんはそれぞれのDiscordのサーバー内でGitHub風にIssuesを管理できるBotです。
 
 ## コマンド
 
