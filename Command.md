@@ -3,11 +3,11 @@
 ### コマンド一覧
 
 ```
->/issues help    問題くんの説明を表示する
->/issues log     問題の一覧を表示する
->/issues submit  問題を投稿する
->/issues show    問題の詳細を表示する
->/issues close   問題を閉じる
+/issues help    問題くんの説明を表示する
+/issues log     問題の一覧を表示する
+/issues submit  問題を投稿する
+/issues show    問題の詳細を表示する
+/issues close   問題を閉じる
 ```
 
 #### /issues help
